@@ -19,7 +19,8 @@ matter above).
 - **Product Hunt**: the Product Hunt gallery, 1270×760 slides `1 Just code` … `7 Try the demo`, and the
   240×240 `Product Hunt thumbnail`
 - **OG images**: one 1200×630 frame per awaitio.com page (`OG · Home`, `OG · Pricing`, …), exported
-  to `apps/site/public/og/<page>.png` (see `.claude/guidelines/site.md`)
+  to `apps/site/public/og/<page>.png` (see `.claude/guidelines/site.md`); `OG · Docs background` is
+  the background of the docs previews, exported to `apps/docs/images/og-background.png`
 - **Twitter**: the X avatar and the 1500×500 profile header
 - **Changelog**: one 1200×630 frame per release (`Release 0.1` … `Release 1.4`), exported at
   `--scale 2` to `apps/docs/images/changelog/<version>.png` (see `.claude/guidelines/changelog.md`);

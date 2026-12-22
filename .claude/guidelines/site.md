@@ -102,7 +102,7 @@ A page whose content has a date of its own (pricing, the legal pages) exports `e
 
 ## OG images come from Figma
 
-Link preview images are made in the Figma file AwaitIO, section "OG images" (one 1200×630 frame per page), exported as PNG to `public/og/<page>.png` and listed in the `OgImage` type, which is what `<Page ogImage>` accepts. Only images of pages that exist go into `public/og/`; `documentation.png` is the preview of docs.awaitio.com, which `apps/docs/docs.json` points at under `seo.metatags`.
+Link preview images are made in the Figma file AwaitIO, section "OG images" (one 1200×630 frame per page), exported as PNG to `public/og/<page>.png` and listed in the `OgImage` type, which is what `<Page ogImage>` accepts. Only images of pages that exist go into `public/og/`. The previews of docs.awaitio.com are not here: Mintlify writes each page's title and description over `apps/docs/images/og-background.png`, set in `apps/docs/docs.json` under `thumbnails`.
 
 ✅ DO: change the frame in Figma and export it again.
 
